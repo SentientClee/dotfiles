@@ -22,6 +22,7 @@ return {
           "diff",
           "diagnostics",
         },
+        lualine_c = { { "filename", path = 2 } },
         lualine_x = { "filetype" },
       },
     })

@@ -2,11 +2,11 @@ return {
   "nvim-treesitter/nvim-treesitter",
   branch = "main",
   lazy = false, -- README: this plugin does not support lazy-loading
-  dependencies = { "JoosepAlviste/nvim-ts-context-commentstring" },
   build = ":TSUpdate",
   config = function()
     -- Runs asynchronously and is a no-op for parsers that are already installed
     require("nvim-treesitter").install({
+      "bash",
       "css",
       "go",
       "html",
@@ -24,6 +24,7 @@ return {
       "typescript",
       "vimdoc",
       "yaml",
+      "zsh",
     })
 
     -- pcall skips filetypes that have no parser installed.

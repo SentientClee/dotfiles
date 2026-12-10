@@ -60,20 +60,6 @@ return {
     end,
   },
   {
-    -- Comment mappings
-    "numToStr/Comment.nvim",
-    dependencies = {
-      -- Improves comment string for embedded languages in TS like TSX
-      "JoosepAlviste/nvim-ts-context-commentstring",
-    },
-    config = function()
-      ---@diagnostic disable-next-line: missing-fields
-      require("Comment").setup({
-        pre_hook = require("ts_context_commentstring.integrations.comment_nvim").create_pre_hook(),
-      })
-    end,
-  },
-  {
     -- mappings to easily delete, change and add such surroundings in pairs
     "kylechui/nvim-surround",
     version = "*", -- Use for stability; omit to use `main` branch for the latest features

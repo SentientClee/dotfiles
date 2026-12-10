@@ -1,14 +1,19 @@
-## Tools
+# Neovim config
 
-Required mainly for [fzf-lua](https://github.com/ibhagwan/fzf-lua). These can be easily installed with Homebrew on Mac.
+My configuration for Neovim. I know longer use vim and tend to stay away from IDEs like VsCode or Cursor. I've opted for no AI in my Neovim environment. Just basic
+autocomplete and code completion. For AI use, I'd prefer to use something like Claude Code or some other harness if letting the AI make the actual edits.
+
+## Dependencies
+
+Required mainly for [fzf-lua](https://github.com/ibhagwan/fzf-lua). These can be easily installed with Homebrew (`brew`) on Mac. Or `pacman` on arch based systems.
 
 - [ripgrep](https://github.com/BurntSushi/ripgrep)
 - [fd](https://github.com/sharkdp/fd)
 - [fzf](https://github.com/junegunn/fzf)
 
-Require to install tools from Mason.
+Required to install tools from Mason.
 
-- NodeJs (if needing to manage multiple node versions use `fnm`)
+- [nodejs](https://nodejs.org/en) (if needing to manage multiple node versions use `fnm`)
 - [golang](https://go.dev/doc/install)
 
 Generally you can run `:checkhealth mason` to see what's missing and install it. You can also try to install the tool manuall in `:Mason` and see the error messages to rectify.
