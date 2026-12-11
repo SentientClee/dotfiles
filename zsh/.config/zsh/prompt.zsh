@@ -1,11 +1,10 @@
 autoload -Uz add-zsh-hook
 
+# source gitstatus zsh plugin
 for p in \
-    /opt/homebrew/opt/gitstatus/gitstatus.plugin.zsh \
-    /usr/local/opt/gitstatus/gitstatus.plugin.zsh \
-    /usr/share/gitstatus/gitstatus.plugin.zsh \
-    "$HOME/gitstatus/gitstatus.plugin.zsh"; do
-  [[ -f "$p" ]] && source "$p" && break
+    "${HOMEBREW_PREFIX:-/opt/homebrew}/opt/gitstatus/gitstatus.plugin.zsh" \
+    "${XDG_DATA_HOME:-$HOME/.local/share}/gitstatus/gitstatus.plugin.zsh"; do
+  [[ -r "$p" ]] && source "$p" && break
 done
 
 if typeset -f gitstatus_start >/dev/null; then
